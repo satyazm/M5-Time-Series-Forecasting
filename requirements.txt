@@ -1,0 +1,25 @@
+# Week 1: data pipeline
+pandas==2.3.3
+numpy==2.0.2
+pyarrow==21.0.0
+pytest==8.4.2
+
+# Week 1: EDA notebook
+matplotlib==3.9.4
+seaborn==0.13.2
+statsmodels==0.14.6
+ipykernel==6.31.0
+nbformat==5.10.4
+nbclient==0.10.2
+jupyter_client==8.6.3
+
+# Week 1: baselines (Naive, SeasonalNaive, CrostonClassic, TSB)
+statsforecast==2.0.3
+
+# Week 2: LightGBM quantile model + tuning + tracking
+lightgbm==4.6.0
+mlflow==3.1.4
+optuna==4.9.0
+
+# Added in later weeks (neuralforecast, hierarchicalforecast, shap,
+# fastapi, streamlit) once we get there.

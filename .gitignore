@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+!data/.gitkeep
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+mlruns/
